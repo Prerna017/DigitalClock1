@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Clock with Weather</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="clock clock1">
+            <div id="hrs">
+                00
+            </div>
+            <div id="colon">
+               <pre> :: </pre> 
+            </div>
+            <div id="mins">
+                00
+            </div>
+        </div>
+
+        <div class="clock clock2">
+            <div class="single-line-date">
+                <span id="full-date">TH 21 AUGUST 2025</span>
+            </div>
+            <div class="time-meta">
+                <span id="am-pm">PM</span>
+                <span id="sec">07</span>
+            </div>
+        </div>
+
+        <div class="clock clock3">
+            <div class="weather-loading" id="weather-loading">
+                <div class="loading-spinner"></div>
+                <div>Detecting location...</div>
+            </div>
+            <div class="weather-content" id="weather-content" style="display: none;">
+                <div id="temperature" class="temperature">
+                    --°C
+                </div>
+                <div id="city" class="city">
+                    Loading...
+                </div>
+                <div id="weather-desc" class="weather-desc">
+                    --
+                </div>
+                <div id="weather-icon" class="weather-icon">
+                    🌤️
+                </div>
+            </div>
+            <div class="weather-error" id="weather-error" style="display: none;">
+                <div>❌</div>
+                <div>Weather unavailable</div>
+                <button id="retry-weather" class="retry-btn">Retry</button>
+            </div>
+        </div>
+    </div>
+    <script src ="script.js"></script>
+</body>
+</html>
